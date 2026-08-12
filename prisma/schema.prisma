@@ -29,7 +29,7 @@ model Post {
   type           PostType
   location       String
   category       String?
-  imageUrl       String?
+  imageUrls       String[]
   phone          String
   whatsappNumber String
   status         PostStatus @default(OPEN)
